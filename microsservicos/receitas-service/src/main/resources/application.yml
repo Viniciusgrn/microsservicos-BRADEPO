@@ -1,0 +1,26 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: receitas-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/farmacia_receitas?createDatabaseIfNotExist=true&serverTimezone=UTC
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+farmacia:
+  ans:
+    intervalo-ms: 60000
+    atraso-inicial-ms: 15000

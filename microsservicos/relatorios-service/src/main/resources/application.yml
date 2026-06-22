@@ -1,0 +1,11 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: relatorios-service
+
+farmacia:
+  servicos:
+    vendas-url: http://localhost:8080
+    catalogo-url: http://localhost:8081

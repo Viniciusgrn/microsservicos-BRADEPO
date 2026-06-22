@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: vendas-service
+  profiles:
+    active: rest
+  datasource:
+    url: jdbc:mysql://localhost:3306/farmacia_vendas?createDatabaseIfNotExist=true&serverTimezone=UTC
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+farmacia:
+  servicos:
+    catalogo-url: http://localhost:8081
+    clientes-url: http://localhost:8082
+    fiscal-url: http://localhost:8083
+    receitas-url: http://localhost:8084
