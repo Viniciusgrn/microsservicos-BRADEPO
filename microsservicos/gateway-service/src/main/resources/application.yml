@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    gateway:
+      routes:
+        - id: vendas
+          uri: http://localhost:8087
+          predicates:
+            - Path=/vendas/**
+        - id: catalogo
+          uri: http://localhost:8081
+          predicates:
+            - Path=/produtos/**
+        - id: clientes
+          uri: http://localhost:8082
+          predicates:
+            - Path=/clientes/**
+        - id: fiscal
+          uri: http://localhost:8083
+          predicates:
+            - Path=/notas/**
+        - id: receitas
+          uri: http://localhost:8084
+          predicates:
+            - Path=/receitas/**
+        - id: relatorios
+          uri: http://localhost:8085
+          predicates:
+            - Path=/relatorios/**
+        - id: farmacia
+          uri: http://localhost:8086
+          predicates:
+            - Path=/farmacias/**

@@ -7,5 +7,5 @@ spring:
 
 farmacia:
   servicos:
-    vendas-url: http://localhost:8080
+    vendas-url: http://localhost:8087
     catalogo-url: http://localhost:8081
